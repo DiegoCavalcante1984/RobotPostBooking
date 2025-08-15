@@ -1,0 +1,11 @@
+{
+    "firstname" : "Ozzy",
+    "lastname" : "Orbourne",
+    "totalprice" : 150,
+    "depositpaid" : false,
+    "bookingdates" : {
+        "checkin" : "2025-08-21",
+        "checkout" : "2025-08-21"
+    },
+    "additionalneeds" : "Breakfast"
+}
